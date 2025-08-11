@@ -6,3 +6,5 @@ plugins:
 
 # Optional: Customize permalinks for posts
 permalink: /posts/:year/:month/:day/:title.html
+baseurl: "/mrgnharrisn.github.io"
+future: true

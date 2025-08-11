@@ -1,12 +1,19 @@
 ---
-layout: posts
+layout: default
 title: All Posts
 ---
 
-<ul>
-  {% for post in site.posts %}
-    <li>
-      <a href="{{ post.url }}">{{ post.title }}</a> - {{ post.date | date: "%b %d, %Y" }}
-    </li>
-  {% endfor %}
-</ul>
+<h1>All Posts</h1>
+
+{% if site.posts.size == 0 %}
+  <p>No posts found!</p>
+{% else %}
+  <ul>
+    {% for post in site.posts %}
+      <li>
+        <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
+        - {{ post.date | date: "%b %d, %Y" }}
+      </li>
+    {% endfor %}
+  </ul>
+{% endif %}
