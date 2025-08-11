@@ -1,10 +1,9 @@
-title: My Dev Blog      # Site title
+title: My Dev Blog
 description: A blog about my development journey
-theme: minima           # Default Jekyll theme (included with GitHub Pages)
+theme: minima
 plugins:
-  - jekyll-feed        # Adds RSS feed (optional but recommended)
-
-# Optional: Customize permalinks for posts
+  - jekyll-feed
 permalink: /posts/:year/:month/:day/:title.html
-baseurl: "/mrgnharrisn.github.io"
+url: "https://mrgnharrisn.github.io"  # Is this the issue?
+baseurl: ""  # Set to EMPTY string
 future: true
