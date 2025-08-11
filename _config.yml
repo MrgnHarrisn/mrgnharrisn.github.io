@@ -1,3 +1,8 @@
-theme: jekyll-theme-minimal
-title: Morgan's Home Page
-description: Book this to keep an eye on my projects!
+title: My Dev Blog      # Site title
+description: A blog about my development journey
+theme: minima           # Default Jekyll theme (included with GitHub Pages)
+plugins:
+  - jekyll-feed        # Adds RSS feed (optional but recommended)
+
+# Optional: Customize permalinks for posts
+permalink: /posts/:year/:month/:day/:title.html
